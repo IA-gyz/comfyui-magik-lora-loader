@@ -18,7 +18,7 @@ Favorites are stored in the browser's local storage. They are local to the brows
 ## Install
 
 1. Unzip this folder into `ComfyUI/custom_nodes/` so the path is:
-   `ComfyUI/custom_nodes/Magik_LoRA_Loader/`
+   `ComfyUI/custom_nodes/comfyui-magik-lora-loader/`
 2. Restart ComfyUI completely.
 3. Refresh the browser tab (a hard refresh may be needed).
 4. Add **Magik LoRA Loader** from `Magik/Loaders`.
